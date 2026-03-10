@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ahmed Hamdy - Back-End Developer specialized in Laravel and API development."
+    />
+    <title>Ahmed Hamdy | Back-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Go to Home">
+          <span class="brand__mark">AH</span>
+          <span class="brand__name">Ahmed Hamdy</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span class="nav__toggleLines" aria-hidden="true"></span>
+            <span class="sr-only">Toggle menu</span>
+          </button>
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#home">Home</a>
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#education">Education</a>
+            <a class="nav__link" href="#experience">Experience</a>
+            <a class="nav__link" href="#projects">Projects</a>
+            <a class="nav__link" href="#testimonials">Feedback</a>
+            <a class="nav__link" href="#skills">Skills</a>
+            <a class="nav__link" href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="heroFull" id="home" aria-label="Home">
+        <div class="heroFx" aria-hidden="true"></div>
+        <div class="container heroFull__content">
+          <div class="heroOverlay" data-reveal="left">
+            <p class="eyebrow eyebrow--onHero">Back-End Developer • Laravel • APIs</p>
+            <h1 class="hero__title hero__title--onHero">Ahmed Hamdy</h1>
+            <p class="hero__lead hero__lead--onHero">
+              <span
+                class="typing"
+                id="typingTarget"
+                data-text="I’m Ahmed Hamdy, a Back-End Developer specialized in Laravel and API development, passionate about building clean and efficient web applications."
+              ></span>
+              <span class="typingCaret" aria-hidden="true"></span>
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Contact Me</a>
+              <a class="btn btn--ghost btn--ghostOnHero" href="#projects">View Projects</a>
+            </div>
+            <div class="hero__badges" aria-label="Highlights">
+              <span class="badge badge--onHero">Laravel</span>
+              <span class="badge badge--onHero">RESTful APIs</span>
+              <span class="badge badge--onHero">MySQL</span>
+              <span class="badge badge--onHero">Clean Code</span>
+            </div>
+          </div>
+        </div>
+        <button class="scrollHint" type="button" id="scrollHint" aria-label="Scroll to next section">
+          <span class="scrollHint__mouse" aria-hidden="true"></span>
+          <span class="scrollHint__arrow" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">About Me</h2>
+            <p class="section__subtitle">
+              A continuous story of how I grew into back-end development and what I’m aiming for next.
+            </p>
+          </div>
+
+          <article class="aboutStory" data-reveal="up">
+            <p>
+              I am a <span class="kw">Back-End Developer</span> graduated from the Faculty of Computers and Information,
+              Zagazig University. I have a strong interest in building scalable web applications and developing
+              efficient <span class="kw">APIs</span>.
+            </p>
+            <p>
+              I have completed a full training program in Back-End development and gained practical
+              experience working with <span class="kw">Laravel</span>, PHP, MySQL, and RESTful APIs. I also have programming
+              experience with C++ and Python.
+            </p>
+            <p>
+              I enjoy solving problems, writing clean and maintainable code, and continuously improving my
+              technical skills. I am currently looking for my first opportunity as a Back-End Developer
+              where I can contribute to real projects and grow professionally.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Education</h2>
+            <p class="section__subtitle">My academic foundation.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timelineItem" data-reveal="up">
+              <div class="timelineItem__dot" aria-hidden="true"></div>
+              <div class="timelineItem__content">
+                <h3 class="timelineItem__title">Bachelor of Computers and Information</h3>
+                <p class="timelineItem__meta">Zagazig University, Egypt</p>
+                <p class="timelineItem__text">
+                  Graduated with a Good grade. During my studies, I built a strong foundation in
+                  programming, algorithms, and software development.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Experience</h2>
+            <p class="section__subtitle">Projects and training experience.</p>
+          </div>
+
+          <div class="card card--padded expCard" data-reveal="up">
+            <div class="experienceHead">
+              <h3 class="experienceHead__title">Back-End Developer (Projects &amp; Training)</h3>
+              <p class="muted">Laravel • PHP • MySQL • REST APIs</p>
+            </div>
+            <ul class="list list--bullets expList">
+              <li class="expBullet" data-reveal="right" data-delay="0">
+                Developed multiple web applications using Laravel and PHP.
+              </li>
+              <li class="expBullet" data-reveal="right" data-delay="90">
+                Built RESTful APIs and handled database design using MySQL.
+              </li>
+              <li class="expBullet" data-reveal="right" data-delay="180">
+                Implemented authentication systems and MVC architecture.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Projects</h2>
+            <p class="section__subtitle">Selected work with a focus on practical systems.</p>
+          </div>
+
+          <div class="grid grid--projects">
+            <article class="project" data-reveal="up">
+              <div class="project__media project__media--zoom" aria-label="Car Wash Management System screenshot placeholder">
+                <svg viewBox="0 0 560 320" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pg1" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.9" />
+                      <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.9" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="560" height="320" rx="18" fill="url(#pg1)" />
+                  <rect x="40" y="52" width="480" height="34" rx="10" fill="rgba(255,255,255,0.26)" />
+                  <rect x="40" y="108" width="220" height="150" rx="14" fill="rgba(255,255,255,0.24)" />
+                  <rect x="280" y="108" width="240" height="64" rx="14" fill="rgba(255,255,255,0.24)" />
+                  <rect x="280" y="194" width="240" height="64" rx="14" fill="rgba(255,255,255,0.24)" />
+                  <text x="280" y="298" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">
+                    Replace with project screenshot
+                  </text>
+                </svg>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Car Wash Management System</h3>
+                <p class="project__desc">
+                  A web application that allows users to find and book car wash services online. The
+                  system provides an easy way for customers to schedule pickup times and manage their
+                  orders.
+                </p>
+                <p class="project__features">
+                  <strong>Key Features:</strong> User authentication and role-based access, booking
+                  services, order management, RESTful API, MySQL database.
+                </p>
+                <div class="stack" aria-label="Tech stack">
+                  <span class="chip">Laravel</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">MySQL</span>
+                  <span class="chip">REST API</span>
+                </div>
+                <div class="project__actions">
+                  <a class="btn btn--primary btn--sm" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--ghost btn--sm" href="https://github.com/ahmehamdy/Car-Wash-Management-System.git" >GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" data-reveal="up" data-delay="90">
+              <div class="project__media project__media--zoom" aria-label="Course Management System screenshot placeholder">
+                <svg viewBox="0 0 560 320" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pg2" x1="1" x2="0" y1="0" y2="1">
+                      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.9" />
+                      <stop offset="100%" stop-color="var(--primary)" stop-opacity="0.9" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="560" height="320" rx="18" fill="url(#pg2)" />
+                  <rect x="40" y="60" width="280" height="38" rx="12" fill="rgba(255,255,255,0.24)" />
+                  <rect x="40" y="120" width="480" height="56" rx="14" fill="rgba(255,255,255,0.22)" />
+                  <rect x="40" y="192" width="480" height="56" rx="14" fill="rgba(255,255,255,0.22)" />
+                  <text x="280" y="298" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">
+                    Replace with project screenshot
+                  </text>
+                </svg>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Course Management System</h3>
+                <p class="project__desc">
+                  Web app for managing courses, instructors, and students. Instructors can create
+                  courses; students can enroll and track progress.
+                </p>
+                <p class="project__features">
+                  <strong>Key Features:</strong> Authentication, role management (Admin, Instructor,
+                  Student), course creation, enrollment system, database relations.
+                </p>
+                <div class="stack" aria-label="Tech stack">
+                  <span class="chip">Laravel</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">MySQL</span>
+                </div>
+                <div class="project__actions">
+                  <a class="btn btn--primary btn--sm" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--ghost btn--sm" href="https://github.com/ahmehamdy/educational_system.git" >GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project" data-reveal="up" data-delay="180">
+              <div class="project__media project__media--zoom" aria-label="Task Management System screenshot placeholder">
+                <svg viewBox="0 0 560 320" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pg3" x1="0" x2="1" y1="1" y2="0">
+                      <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.9" />
+                      <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.9" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="560" height="320" rx="18" fill="url(#pg3)" />
+                  <rect x="40" y="56" width="200" height="40" rx="12" fill="rgba(255,255,255,0.24)" />
+                  <rect x="40" y="120" width="480" height="34" rx="10" fill="rgba(255,255,255,0.22)" />
+                  <rect x="40" y="168" width="480" height="34" rx="10" fill="rgba(255,255,255,0.22)" />
+                  <rect x="40" y="216" width="480" height="34" rx="10" fill="rgba(255,255,255,0.22)" />
+                  <text x="280" y="298" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">
+                    Replace with project screenshot
+                  </text>
+                </svg>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Task Management System</h3>
+                <p class="project__desc">Simple task management app for organizing daily tasks.</p>
+                <p class="project__features">
+                  <strong>Key Features:</strong> Create/update/delete tasks, task status management,
+                  user authentication, clean database.
+                </p>
+                <div class="stack" aria-label="Tech stack">
+                  <span class="chip">Laravel</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">MySQL</span>
+                </div>
+                <div class="project__actions">
+                  <a class="btn btn--primary btn--sm" href="#" aria-disabled="true">Live Demo</a>
+                  <a class="btn btn--ghost btn--sm" href="#" aria-disabled="true">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- <p class="muted note">
+            Tip: Replace the project button links with your real Live Demo and GitHub URLs.
+          </p> -->
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Testimonials</h2>
+            <p class="section__subtitle">A few words from people I worked with and learned from.</p>
+          </div>
+
+          <div class="grid grid--testimonials">
+            <article class="testimonial" data-reveal="up" data-rating="5" aria-label="Testimonial rated 5 out of 5">
+              <div class="testimonial__top">
+                <div class="testimonial__who">
+                  <div class="testimonial__name">Anonymous Mentor</div>
+                  <div class="testimonial__role muted">Back-End Training</div>
+                </div>
+                <div class="stars" aria-hidden="true"></div>
+              </div>
+              <p class="testimonial__text">
+                “Ahmed is an outstanding Back-End Developer! Highly skilled in Laravel and APIs, and always focused on clean,
+                maintainable solutions.”
+              </p>
+            </article>
+
+            <article class="testimonial" data-reveal="up" data-delay="90" data-rating="5" aria-label="Testimonial rated 5 out of 5">
+              <div class="testimonial__top">
+                <div class="testimonial__who">
+                  <div class="testimonial__name">Project Teammate</div>
+                  <div class="testimonial__role muted">Collaboration</div>
+                </div>
+                <div class="stars" aria-hidden="true"></div>
+              </div>
+              <p class="testimonial__text">
+                “Great at building RESTful APIs and designing MySQL databases. Communicates clearly and delivers reliable
+                backend features.”
+              </p>
+            </article>
+
+            <article class="testimonial" data-reveal="up" data-delay="180" data-rating="4" aria-label="Testimonial rated 4 out of 5">
+              <div class="testimonial__top">
+                <div class="testimonial__who">
+                  <div class="testimonial__name">Anonymous Reviewer</div>
+                  <div class="testimonial__role muted">Code Review</div>
+                </div>
+                <div class="stars" aria-hidden="true"></div>
+              </div>
+              <p class="testimonial__text">
+                “Strong foundation in Laravel MVC and authentication. Writes clean code and is constantly improving.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Skills</h2>
+            <p class="section__subtitle">Tools and technologies I work with.</p>
+          </div>
+
+          <div class="grid grid--skills">
+            <div class="skill" data-reveal="up" data-delay="0">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <path
+                    d="M6 7.4 12.2 4l5.4 3.2v5.2l-4 2.4-4-2.4V7.4Zm9.4 5.4 4.1-2.4L25.9 12v5.2l-4 2.4-4.5-2.6V12.8Zm-9.4 5 4.1-2.4 4.5 2.6v5.2L10 25.6 6 23.2v-5.4Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <div class="skill__name">Laravel</div>
+            </div>
+            <div class="skill" data-reveal="up" data-delay="60">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <ellipse cx="16" cy="16" rx="13" ry="8.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path
+                    d="M10 13h2.6c1.5 0 2.4.8 2.4 2.2 0 1.6-1.1 2.5-2.6 2.5H11v1.6H9.2V13H10Zm1.9 3.4c.7 0 1.1-.3 1.1-.9s-.4-.9-1.1-.9H11v1.8h.9Zm6.1-3.4h2.6c1.5 0 2.4.8 2.4 2.2 0 1.6-1.1 2.5-2.6 2.5h-1v1.6h-1.9V13Zm1.9 3.4c.7 0 1.1-.3 1.1-.9s-.4-.9-1.1-.9h-.9v1.8h.9Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <div class="skill__name">PHP</div>
+            </div>
+            <div class="skill" data-reveal="up" data-delay="120">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <path
+                    d="M9 13.5c0-3.3 3.1-6 7-6s7 2.7 7 6-3.1 6-7 6-7-2.7-7-6Zm-3 9.5c0-3.5 4.1-6.3 10-6.3s10 2.8 10 6.3V25H6v-2Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <div class="skill__name">MySQL</div>
+            </div>
+            <div class="skill" data-reveal="up" data-delay="180">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <path
+                    d="M7.4 14.6 14.6 7.4a1.9 1.9 0 0 1 2.7 0l7.2 7.2a1.9 1.9 0 0 1 0 2.7l-4.5 4.5a1.9 1.9 0 0 1-2.7 0l-1.1-1.1"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="14.5" cy="12.1" r="1.4" fill="currentColor" />
+                  <circle cx="17.5" cy="19.9" r="1.4" fill="currentColor" />
+                  <circle cx="11.1" cy="15.5" r="1.4" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="skill__name">Git</div>
+            </div>
+            <div class="skill" data-reveal="up" data-delay="240">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <circle cx="16" cy="16" r="9.6" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path
+                    d="M12.4 17.8 18 12.2l2.2 2.2-5.6 5.6a1.4 1.4 0 0 1-2 0l-1.1-1.1a1.4 1.4 0 0 1 1.9-2.1Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <div class="skill__name">Postman</div>
+            </div>
+            <div class="skill" data-reveal="up" data-delay="300">
+              <div class="skill__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" class="skillLogo">
+                  <path
+                    d="M16 5.4 7.2 10.5v10.9L16 26.6l8.8-5.2V10.5L16 5.4Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M15 14h2v1.2h1.2v2H17V18.4H15V17.2h-1.2v-2H15V14Zm5.6 0h1.4v1.2h1.2v2H22v1.2h-1.4V17.2h-1.2v-2h1.2V14Zm-9 0h1.4v1.2h1.2v2h-1.2v1.2H11v-1.2h-1.2v-2H11V14Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+              <div class="skill__name">C++</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Contact</h2>
+            <p class="section__subtitle">Tap an icon to reach me.</p>
+          </div>
+
+          <div class="contactIcons" data-reveal="up">
+            <a class="contactIcon" href="mailto:elbayahmed4@mail.com" aria-label="Email Ahmed">
+              <span class="contactIcon__ring" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5v-11Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="m6.5 7.2 5.3 4.3c.5.4 1.1.4 1.6 0l5.1-4.3"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span class="contactIcon__label">Email</span>
+            </a>
+
+            <a class="contactIcon" href="tel:+201009941601" aria-label="Call Ahmed">
+              <span class="contactIcon__ring" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M8 5.5c0-.8.7-1.5 1.5-1.5h5c.8 0 1.5.7 1.5 1.5V19c0 .8-.7 1.5-1.5 1.5h-5C8.7 20.5 8 19.8 8 19V5.5Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M10 17.5h4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span class="contactIcon__label">Phone</span>
+            </a>
+
+            <a class="contactIcon" href="https://github.com/ahmehamdy" target="_blank" rel="noreferrer" aria-label="Ahmed on GitHub">
+              <span class="contactIcon__ring" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.1 0 1 .1.3-.9.7-1.4 1.2-1.7-2.3-.2-4.7-1.1-4.7-5.2 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.1-2.4 5-4.7 5.2.7.6 1.3 1.7 1.3 3.4v2.5c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="contactIcon__label">GitHub</span>
+            </a>
+
+            <a class="contactIcon" href="https://www.linkedin.com/in/ahmed-hamdy-8743133a1/" target="_blank" rel="noreferrer" aria-label="Ahmed on LinkedIn">
+              <span class="contactIcon__ring" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M6.5 6.8a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM4.5 21V9h4v12h-4ZM10.5 9h3.8v1.6h.1c.6-1 1.9-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span class="contactIcon__label">LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="footerBg" aria-hidden="true">
+        <span class="footerBlob footerBlob--1"></span>
+        <span class="footerBlob footerBlob--2"></span>
+      </div>
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">
+            <span class="brand__mark brand__mark--footer">AH</span>
+            <div>
+              <div class="footer__name">Ahmed Hamdy</div>
+              <div class="footer__copy muted" id="copyrightLine"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <div class="footer__col">
+            <div class="footer__title">Quick links</div>
+            <a class="footer__link" href="#home">Home</a>
+            <a class="footer__link" href="#about">About</a>
+            <a class="footer__link" href="#projects">Projects</a>
+            <a class="footer__link" href="#contact">Contact</a>
+          </div>
+          <div class="footer__col">
+            <div class="footer__title">Social</div>
+            <a class="footer__link" href="https://github.com/ahmehamdy" target="_blank" rel="noreferrer"
+              >GitHub</a
+            >
+            <a
+              class="footer__link"
+              href="https://www.linkedin.com/in/ahmed-hamdy-8743133a1/"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="toTop" type="button" id="toTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12 5 5 12l1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12 12 5Z"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
